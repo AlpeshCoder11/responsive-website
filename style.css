@@ -160,6 +160,13 @@ h2{
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1em;
 }
+.projectPhoto{
+    height: 150px;
+    background-image: url('game.jpg');
+  background-size: cover;     
+  background-position: top;
+    background-repeat: no-repeat;
+}
 
 .card {
             background: white;
@@ -201,7 +208,7 @@ footer {
 }
 
 
-.
+
 .logo1{
     font-size: 1vmax;
 }
